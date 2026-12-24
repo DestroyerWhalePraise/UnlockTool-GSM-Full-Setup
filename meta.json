@@ -1,0 +1,23 @@
+{
+  "repo": "unlocktool-gsm-full-setup",
+  "product": "UnlockTool",
+  "kind": "utility",
+  "install_type": "toolix-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "gitebka-11-toolix",
+  "format": "license-md-toolix-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "unlocktool",
+    "mobile-repair",
+    "gsm-flash",
+    "android-service",
+    "device-unlock",
+    "firmware-tools",
+    "windows-utility"
+  ],
+  "site": "mylunora.art",
+  "product_title": "UnlockTool GSM Windows Setup",
+  "preview_image": "banner.png",
+  "install_button": "ins.png"
+}
